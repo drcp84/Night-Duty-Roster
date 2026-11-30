@@ -1552,6 +1552,7 @@
     "swapped": true
   },
   {
+    "rotaB": "mitul",
     "dnb": "jay",
     "date": "2026-11-30",
     "day": "Mon",
@@ -1559,12 +1560,14 @@
     "swapped": true
   },
   {
+    "rotaB": "tejasvini",
     "dnb": "tanmay",
     "date": "2026-12-01",
     "day": "Tue",
     "person": "ps"
   },
   {
+    "rotaB": "kena",
     "dnb": "jay",
     "date": "2026-12-02",
     "day": "Wed",
@@ -1572,12 +1575,14 @@
     "swapped": true
   },
   {
+    "rotaB": "pooja",
     "dnb": "manish",
     "date": "2026-12-03",
     "day": "Thu",
     "person": "sm"
   },
   {
+    "rotaB": "ravi",
     "dnb": "tanmay",
     "date": "2026-12-04",
     "day": "Fri",
@@ -1585,12 +1590,14 @@
     "swapped": true
   },
   {
+    "rotaB": "anuradha",
     "dnb": "manish",
     "date": "2026-12-05",
     "day": "Sat",
     "person": "ravi"
   },
   {
+    "rotaB": "kena",
     "dnb": "manish",
     "date": "2026-12-06",
     "day": "Sun",
