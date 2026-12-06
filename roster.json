@@ -1623,7 +1623,8 @@
   {
     "date": "2026-12-10",
     "day": "Thu",
-    "person": "cp"
+    "person": "mp",
+    "swapped": true
   },
   {
     "date": "2026-12-11",
