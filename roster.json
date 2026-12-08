@@ -1667,7 +1667,8 @@
   {
     "date": "2026-12-16",
     "day": "Wed",
-    "person": "ks"
+    "person": "sm",
+    "swapped": true
   },
   {
     "date": "2026-12-17",
