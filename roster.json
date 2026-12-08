@@ -1679,7 +1679,8 @@
   {
     "date": "2026-12-18",
     "day": "Fri",
-    "person": "sm"
+    "person": "ks",
+    "swapped": true
   },
   {
     "date": "2026-12-19",
