@@ -2,7 +2,8 @@
   {
     "date": "2027-01-01",
     "day": "Fri",
-    "person": "sm"
+    "person": "cp",
+    "swapped": true
   },
   {
     "date": "2027-01-02",
