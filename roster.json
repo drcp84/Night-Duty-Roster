@@ -1710,7 +1710,8 @@
   {
     "date": "2026-12-21",
     "day": "Mon",
-    "person": "mp"
+    "person": "cp",
+    "swapped": true
   },
   {
     "date": "2026-12-22",
