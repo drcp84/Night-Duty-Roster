@@ -1726,7 +1726,8 @@
   {
     "date": "2026-12-24",
     "day": "Thu",
-    "person": "cp"
+    "person": "mp",
+    "swapped": true
   },
   {
     "date": "2026-12-25",
