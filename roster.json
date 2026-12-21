@@ -1708,38 +1708,45 @@
     "person": "mp"
   },
   {
+    "rotaB": "mitul",
     "date": "2026-12-21",
     "day": "Mon",
     "person": "cp",
     "swapped": true
   },
   {
+    "rotaB": "ravi",
     "date": "2026-12-22",
     "day": "Tue",
     "person": "ps"
   },
   {
+    "rotaB": "kena",
     "date": "2026-12-23",
     "day": "Wed",
     "person": "ks"
   },
   {
+    "rotaB": "anuradha",
     "date": "2026-12-24",
     "day": "Thu",
     "person": "mp",
     "swapped": true
   },
   {
+    "rotaB": "pooja",
     "date": "2026-12-25",
     "day": "Fri",
     "person": "sm"
   },
   {
+    "rotaB": "tejasvini",
     "date": "2026-12-26",
     "day": "Sat",
     "person": "sm"
   },
   {
+    "rotaB": "tejasvini",
     "date": "2026-12-27",
     "day": "Sun",
     "person": "cp"
