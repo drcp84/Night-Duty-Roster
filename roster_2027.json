@@ -1,15 +1,42 @@
 [
   {
+    "date": "2026-12-28",
+    "day": "Mon",
+    "person": null,
+    "rotaB": "drishti"
+  },
+  {
+    "date": "2026-12-29",
+    "day": "Tue",
+    "person": null,
+    "rotaB": "abhi"
+  },
+  {
+    "date": "2026-12-30",
+    "day": "Wed",
+    "person": null,
+    "rotaB": "tanmay"
+  },
+  {
+    "date": "2026-12-31",
+    "day": "Thu",
+    "person": null,
+    "rotaB": "tanmay"
+  },
+  {
+    "rotaB": "jay",
     "date": "2027-01-01",
     "day": "Fri",
     "person": "sm"
   },
   {
+    "rotaB": "jay",
     "date": "2027-01-02",
     "day": "Sat",
     "person": "cp"
   },
   {
+    "rotaB": "tanmay",
     "date": "2027-01-03",
     "day": "Sun",
     "person": "mitul/ravi"
