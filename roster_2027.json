@@ -3,40 +3,47 @@
     "date": "2026-12-28",
     "day": "Mon",
     "person": null,
-    "rotaB": "drishti"
+    "rotaB": "drishti",
+    "dnb": "drishti"
   },
   {
     "date": "2026-12-29",
     "day": "Tue",
     "person": null,
-    "rotaB": "abhi"
+    "rotaB": "abhi",
+    "dnb": "abhi"
   },
   {
     "date": "2026-12-30",
     "day": "Wed",
     "person": null,
-    "rotaB": "tanmay"
+    "rotaB": "tanmay",
+    "dnb": "tanmay"
   },
   {
     "date": "2026-12-31",
     "day": "Thu",
     "person": null,
-    "rotaB": "tanmay"
+    "rotaB": "tanmay",
+    "dnb": "tanmay"
   },
   {
     "rotaB": "jay",
+    "dnb": "jay",
     "date": "2027-01-01",
     "day": "Fri",
     "person": "sm"
   },
   {
     "rotaB": "jay",
+    "dnb": "jay",
     "date": "2027-01-02",
     "day": "Sat",
     "person": "cp"
   },
   {
     "rotaB": "tanmay",
+    "dnb": "tanmay",
     "date": "2027-01-03",
     "day": "Sun",
     "person": "mitul/ravi"
