@@ -1761,18 +1761,21 @@
   },
   {
     "rotaB": "drishti",
+    "dnb": "drishti",
     "date": "2026-12-28",
     "day": "Mon",
     "person": "mp"
   },
   {
     "rotaB": "abhi",
+    "dnb": "abhi",
     "date": "2026-12-29",
     "day": "Tue",
     "person": "ps"
   },
   {
     "rotaB": "tanmay",
+    "dnb": "tanmay",
     "date": "2026-12-30",
     "day": "Wed",
     "person": "cp",
@@ -1780,6 +1783,7 @@
   },
   {
     "rotaB": "tanmay",
+    "dnb": "tanmay",
     "date": "2026-12-31",
     "day": "Thu",
     "person": "ks",
@@ -1787,18 +1791,21 @@
   },
   {
     "rotaB": "jay",
+    "dnb": "jay",
     "date": "2027-01-01",
     "day": "Fri",
     "person": null
   },
   {
     "rotaB": "jay",
+    "dnb": "jay",
     "date": "2027-01-02",
     "day": "Sat",
     "person": null
   },
   {
     "rotaB": "tanmay",
+    "dnb": "tanmay",
     "date": "2027-01-03",
     "day": "Sun",
     "person": null
