@@ -1775,7 +1775,8 @@
     "rotaB": "anuradha",
     "date": "2026-12-30",
     "day": "Wed",
-    "person": "ks"
+    "person": "cp",
+    "swapped": true
   },
   {
     "rotaB": "tejasvini",
@@ -1784,21 +1785,21 @@
     "person": "cp"
   },
   {
+    "rotaB": "ravi",
     "date": "2027-01-01",
     "day": "Fri",
-    "person": null,
-    "rotaB": "ravi"
+    "person": null
   },
   {
+    "rotaB": "pooja",
     "date": "2027-01-02",
     "day": "Sat",
-    "person": null,
-    "rotaB": "pooja"
+    "person": null
   },
   {
+    "rotaB": "kena",
     "date": "2027-01-03",
     "day": "Sun",
-    "person": null,
-    "rotaB": "kena"
+    "person": null
   }
 ]
